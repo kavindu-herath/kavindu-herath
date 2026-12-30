@@ -52,7 +52,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kavindu-herath&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavindu-herath&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 
 </div>
