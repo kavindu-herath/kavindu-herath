@@ -13,8 +13,15 @@
 
 ---
 
-### Tech Stack
+### Featured Projects
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **expense-budget-manager** | Java, Maven, Swing, FlatLaf, MySQL | Light/Dark UI, budget limits & LKR formatting |
+| **sl-train-ticket-reservation** | Java, Maven, MySQL | Station/date filters, seat map & PDF export |
+| **Driving School Management (DSMS)** | Java, Swing, MySQL | Student scheduling & custom branding |
+| **Book Shop Management System** | Java, MySQL | Inventory handling, billing & sales tracking |
 
+### Tech Stack
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,cs,java,mysql,maven,html,css,js,git,github,arduino,vscode,linux&perline=7" alt="Tech Stack" />
 </p>
