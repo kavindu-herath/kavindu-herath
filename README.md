@@ -18,7 +18,7 @@
 | :--- | :--- | :--- |
 | **expense-budget-manager** | Java, Maven, Swing, FlatLaf, MySQL | Light/Dark UI, budget limits & LKR formatting |
 | **sl-train-ticket-reservation** | Java, Maven, MySQL | Station/date filters, seat map & PDF export |
-| **Driving School Management (DSMS)** | Java, Swing, MySQL | Student scheduling & custom branding |
+| **Driving School Management (DSMS)** | C#, WPF, MySQL | Student scheduling & custom branding |
 | **Book Shop Management System** | Java, MySQL | Inventory handling, billing & sales tracking |
 
 ### Tech Stack
